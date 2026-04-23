@@ -1,0 +1,13 @@
+feature,importance,source
+specialty_match,0.1630362197939962,shap
+dist_cov_interaction,0.03743344521912794,shap
+dist_rating_interaction,0.03624550589505297,shap
+availability_score,0.026012626944690063,shap
+distance_score,0.02459999999718151,shap
+insurance_coverage_match,0.02161191525990224,shap
+rating_norm,0.013994318676121165,shap
+plan_accepted_flag,0.013157919981686857,shap
+in_network_flag,0.012055297179687164,shap
+copay_score,0.012025248489309661,shap
+telehealth_flag,0.006097212434489353,shap
+accepting_new_patients_flag,0.004634010202132812,shap

@@ -1,0 +1,18 @@
+{
+  "seed": 42,
+  "dataset_rows": 504,
+  "class_distribution": {
+    "Low": 363,
+    "Medium": 105,
+    "High": 36
+  },
+  "cv_average_metrics_file": "C:\\Users\\sethu\\OneDrive\\Documents\\AltairRapidMiner\\AI Studio\\My_Healthcare_Proj\\experiments\\testing_artifacts\\cv_average_metrics.csv",
+  "holdout_comparison_file": "C:\\Users\\sethu\\OneDrive\\Documents\\AltairRapidMiner\\AI Studio\\My_Healthcare_Proj\\experiments\\testing_artifacts\\ab_holdout_comparison.csv",
+  "selected_final_model": "baseline_logistic",
+  "selected_model_artifacts": {
+    "cm_path": "C:\\Users\\sethu\\OneDrive\\Documents\\AltairRapidMiner\\AI Studio\\My_Healthcare_Proj\\experiments\\testing_artifacts\\confusion_matrix_baseline_logistic.csv",
+    "per_class_path": "C:\\Users\\sethu\\OneDrive\\Documents\\AltairRapidMiner\\AI Studio\\My_Healthcare_Proj\\experiments\\testing_artifacts\\per_class_report_baseline_logistic.csv",
+    "misclassified_path": "C:\\Users\\sethu\\OneDrive\\Documents\\AltairRapidMiner\\AI Studio\\My_Healthcare_Proj\\experiments\\testing_artifacts\\misclassified_examples_baseline_logistic.csv",
+    "error_summary_path": "C:\\Users\\sethu\\OneDrive\\Documents\\AltairRapidMiner\\AI Studio\\My_Healthcare_Proj\\experiments\\testing_artifacts\\error_type_summary_baseline_logistic.csv"
+  }
+}

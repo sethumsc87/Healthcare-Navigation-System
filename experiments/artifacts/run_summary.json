@@ -1,0 +1,29 @@
+{
+  "dataset_rows": 504,
+  "class_counts": {
+    "Low": 364,
+    "Medium": 112,
+    "High": 28
+  },
+  "best_random_forest_params": {
+    "n_estimators": 100,
+    "min_samples_split": 2,
+    "min_samples_leaf": 1,
+    "max_features": "sqrt",
+    "max_depth": 10
+  },
+  "baseline_metrics": {
+    "model": "logistic_regression_baseline",
+    "accuracy": 0.9682539682539683,
+    "precision_weighted": 0.9708333333333333,
+    "recall_weighted": 0.9682539682539683,
+    "f1_weighted": 0.9688663427442082
+  },
+  "optimized_metrics": {
+    "model": "random_forest_optimized",
+    "accuracy": 0.9682539682539683,
+    "precision_weighted": 0.9685185185185186,
+    "recall_weighted": 0.9682539682539683,
+    "f1_weighted": 0.9678636386580757
+  }
+}

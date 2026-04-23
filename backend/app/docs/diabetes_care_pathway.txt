@@ -1,0 +1,7 @@
+Diabetes Care Pathway
+
+For routine diabetes follow-up, review recent A1C trend, blood pressure readings, weight, and current medication adherence.
+
+Escalate care coordination when there is sustained hyperglycemia, repeated hypoglycemia episodes, or barriers to medication access.
+
+Document patient education topics including diet, physical activity, foot care, and symptom monitoring.

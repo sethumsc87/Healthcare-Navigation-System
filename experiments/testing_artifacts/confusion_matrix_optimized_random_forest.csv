@@ -1,0 +1,4 @@
+,pred_High,pred_Low,pred_Medium
+true_High,7,0,2
+true_Low,0,85,6
+true_Medium,1,0,25
